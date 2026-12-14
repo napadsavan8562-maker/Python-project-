@@ -1,1 +1,28 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seendy | ที่ปรึกษาประกันชีวิต</title>
+</head>
+<body>
+
+    <h1>สวัสดีค่ะ ยินดีต้อนรับสู่ Seendy</h1>
+
+    <h2>วางแผนวันนี้ เพื่อความอุ่นใจในวันหน้า</h2>
+
+    <p>ที่ปรึกษาด้านประกันชีวิต
+    และการวางแผนการเงิน</p>
+
+    <h3>บริการของเรา</h3>
+    <ul>
+        <li>ประกันชีวิต</li>
+        <li>ประกันสุขภาพ</li>
+        <li>ประกันโรคร้ายแรง</li>
+        <li>ประกันสะสมทรัพย์</li>
+    </ul>
+
+</body>
+</html>
+
